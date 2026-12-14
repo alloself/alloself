@@ -4,7 +4,7 @@ Fullstack developer: Vue and React on the frontend, Laravel and Django on the ba
 
 - 🎨 **Frontend.** Vue 3 / Nuxt and React / Next.js on TypeScript, UI kits and design systems.
 - ⚙️ **Backend.** Laravel and Django: APIs, CMS, queues, realtime.
-- 🤖 **AI tooling.** Agent Skills, Claude Code subagents and hooks, MCP servers.
+- 🤖 **AI.** LLM agents and AI chats on LangChain / LangGraph, agentic RAG, MCP servers, Claude Code skills, subagents and hooks.
 
 📫 Open to collaboration on Vue, React, Laravel and Django projects. Message me on [Telegram](https://t.me/alloself).
 
@@ -22,13 +22,13 @@ Fullstack developer: Vue and React on the frontend, Laravel and Django on the ba
 ![PHP](https://img.shields.io/badge/php-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Python](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Node.js](https://img.shields.io/badge/node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgresql-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
 
 **Infrastructure**<br>
-![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/apache_kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![Caddy](https://img.shields.io/badge/caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github_actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/apache_kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![Caddy](https://img.shields.io/badge/caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github_actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab_ci-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 
 **Testing**<br>
 ![Vitest](https://img.shields.io/badge/vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white) ![Cypress](https://img.shields.io/badge/cypress-69D3A7?style=for-the-badge&logo=cypress&logoColor=black) ![Playwright](assets/playwright.svg) ![Stryker](https://img.shields.io/badge/stryker-E74C3C?style=for-the-badge&logo=stryker&logoColor=white)
 
 **AI**<br>
-![Claude Code](https://img.shields.io/badge/claude_code-D97757?style=for-the-badge&logo=claude&logoColor=white) ![MCP](https://img.shields.io/badge/mcp-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Claude Code](https://img.shields.io/badge/claude_code-D97757?style=for-the-badge&logo=claude&logoColor=white) ![MCP](https://img.shields.io/badge/mcp-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white) ![LangChain](https://img.shields.io/badge/langchain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/langgraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
 
 ### 🧭 Approach
 
@@ -36,6 +36,7 @@ Fullstack developer: Vue and React on the frontend, Laravel and Django on the ba
 - **TypeScript & JavaScript:** strict mode, no `any`, Zod validation at the boundaries, composition over inheritance, immutable data, small pure functions.
 - **Performance:** server-state caching with Pinia Colada and TanStack Query, virtualized lists for large datasets, SSR with Nuxt and Next.js.
 - **Architecture:** layer boundaries enforced with Deptrac, static analysis with PHPStan and ESLint.
+- **AI engineering:** tool calling and subagents, agentic RAG (retrieval through Meilisearch search and uploaded documents), golden-set evals, Langfuse tracing, a PII guard in front of model providers (OpenAI, DeepSeek).
 - **Testing:** unit, integration and e2e tests; expected values come from the spec, not the code. Pest, Vitest, Cypress, Playwright, mutation testing with Stryker.
 
 ### 🚀 Projects
@@ -52,7 +53,7 @@ Fullstack-разработчик: Vue и React на фронтенде, Laravel 
 
 - 🎨 **Фронтенд.** Vue 3 / Nuxt и React / Next.js на TypeScript, UI-киты и дизайн-системы.
 - ⚙️ **Бэкенд.** Laravel и Django: API, CMS, очереди, realtime.
-- 🤖 **AI-инструменты.** Agent Skills, сабагенты и хуки для Claude Code, MCP-серверы.
+- 🤖 **AI.** LLM-агенты и AI-чаты на LangChain / LangGraph, agentic RAG, MCP-серверы, скиллы, сабагенты и хуки для Claude Code.
 
 📫 Беру проекты на Vue, React, Laravel и Django, пишите в [Telegram](https://t.me/alloself).
 
@@ -62,6 +63,7 @@ Fullstack-разработчик: Vue и React на фронтенде, Laravel 
 - **TypeScript и JavaScript:** strict-режим, без `any`, валидация через Zod на границах, композиция вместо наследования, иммутабельные данные, маленькие чистые функции.
 - **Производительность:** кэш серверного состояния через Pinia Colada и TanStack Query, виртуализация больших списков, SSR на Nuxt и Next.js.
 - **Архитектура:** границы слоёв проверяет Deptrac, статический анализ через PHPStan и ESLint.
+- **AI-инженерия:** tool calling и сабагенты, agentic RAG (поиск через Meilisearch и загруженные документы), эвалы на golden set, трейсинг в Langfuse, защита персональных данных перед провайдерами моделей (OpenAI, DeepSeek).
 - **Тесты:** unit-, интеграционные и e2e-тесты; ожидаемые значения берутся из спецификации, а не из кода. Pest, Vitest, Cypress, Playwright, мутационное тестирование через Stryker.
 
 **Проекты**
